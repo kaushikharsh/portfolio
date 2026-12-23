@@ -20,3 +20,9 @@ test('offers the resume only when the file ships with the site', () => {
 test('does not publish a phone number', () => {
   expect(html.replace(/<(script|style)[\s\S]*?<\/\1>/g, '')).not.toMatch(/tel:|\d{3}-\d{3}-\d{4}/)
 })
+
+test('a shared link shows a preview image that ships with the site', () => {
+  const image = html.match(/property="og:image" content="https:\/\/kaushikharsh\.github\.io\/portfolio\/([^"]+)"/)?.[1]
+  expect(image).toBeDefined()
+  expect(existsSync(`dist/${image}`)).toBe(true)
+})
