@@ -372,6 +372,7 @@ h3 {
   --size: calc(var(--step) * 0.75);
   position: relative;
   height: 48px;
+  overflow: clip; /* squares still sliding after a resize must not widen the page */
   margin-top: 0.25rem;
   border-bottom: 2px solid var(--line);
 }
