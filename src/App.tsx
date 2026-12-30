@@ -43,7 +43,7 @@ export function App() {
             </div>
             <QueueDemo playing={playing} />
           </article>
-          <div className="columns">
+          <div className="columns stories">
             {stories.map(({ title, detail }) => (
               <article key={title}>
                 <h3>{title}</h3>

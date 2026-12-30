@@ -35,6 +35,10 @@ export const stories = [
       'An agentic workflow that reads PDFs, images and spreadsheets and checks them against set rules, so people spend less time on manual review.',
   },
   {
+    title: 'AI models, set up and running',
+    detail: 'I set up and deploy AI models in Azure AI Foundry, then connect them to the apps that use them.',
+  },
+  {
     title: 'AI that builds web pages',
     detail: 'At atmosol, I built the AI agent that creates UI templates and a custom chat on GPT models.',
   },
@@ -67,6 +71,7 @@ export const stack = [
   'ASP.NET Core',
   'Azure',
   'Azure Service Bus',
+  'Azure AI Foundry',
   'SQL Server',
   'PostgreSQL',
   'React',
